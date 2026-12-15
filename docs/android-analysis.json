@@ -1,0 +1,1943 @@
+{
+  "files": [
+    {
+      "path": "java\\com\\mydeck\\app\\AppModule.kt",
+      "extension": ".kt",
+      "lines": 80,
+      "package": "com.mydeck.app"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\MainActivity.kt",
+      "extension": ".kt",
+      "lines": 169,
+      "package": "com.mydeck.app"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\MainViewModel.kt",
+      "extension": ".kt",
+      "lines": 69,
+      "package": "com.mydeck.app"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\MyDeckApplication.kt",
+      "extension": ".kt",
+      "lines": 159,
+      "package": "com.mydeck.app"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\coroutine\\ApplicationScope.kt",
+      "extension": ".kt",
+      "lines": 5,
+      "package": "com.mydeck.app.coroutine"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\coroutine\\IoDispatcher.kt",
+      "extension": ".kt",
+      "lines": 5,
+      "package": "com.mydeck.app.coroutine"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\di\\ViewModelModule.kt",
+      "extension": ".kt",
+      "lines": 13,
+      "package": "com.mydeck.app.di"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\BookmarkCreateException.kt",
+      "extension": ".kt",
+      "lines": 8,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\BookmarkFlagsApplier.kt",
+      "extension": ".kt",
+      "lines": 29,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\BookmarkRepository.kt",
+      "extension": ".kt",
+      "lines": 148,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\BookmarkRepositoryImpl.kt",
+      "extension": ".kt",
+      "lines": 1243,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\CollectionRepository.kt",
+      "extension": ".kt",
+      "lines": 16,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\CollectionRepositoryImpl.kt",
+      "extension": ".kt",
+      "lines": 149,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\HighlightsRepository.kt",
+      "extension": ".kt",
+      "lines": 773,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\OAuthCallbackRepository.kt",
+      "extension": ".kt",
+      "lines": 28,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\UserRepository.kt",
+      "extension": ".kt",
+      "lines": 30,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\UserRepositoryImpl.kt",
+      "extension": ".kt",
+      "lines": 192,
+      "package": "com.mydeck.app.domain"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\content\\AnnotationHtmlEnricher.kt",
+      "extension": ".kt",
+      "lines": 174,
+      "package": "com.mydeck.app.domain.content"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\content\\AnnotationHtmlParser.kt",
+      "extension": ".kt",
+      "lines": 61,
+      "package": "com.mydeck.app.domain.content"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\content\\AnnotationMarkup.kt",
+      "extension": ".kt",
+      "lines": 31,
+      "package": "com.mydeck.app.domain.content"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\content\\ContentPackageManager.kt",
+      "extension": ".kt",
+      "lines": 323,
+      "package": "com.mydeck.app.domain.content"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\content\\ContentSource.kt",
+      "extension": ".kt",
+      "lines": 14,
+      "package": "com.mydeck.app.domain.content"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\content\\OfflineContentForm.kt",
+      "extension": ".kt",
+      "lines": 46,
+      "package": "com.mydeck.app.domain.content"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\content\\OfflineContentPathHandler.kt",
+      "extension": ".kt",
+      "lines": 71,
+      "package": "com.mydeck.app.domain.content"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\mapper\\BookmarkMapper.kt",
+      "extension": ".kt",
+      "lines": 197,
+      "package": "com.mydeck.app.domain.mapper"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\Annotation.kt",
+      "extension": ".kt",
+      "lines": 19,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\AppAppearance.kt",
+      "extension": ".kt",
+      "lines": 78,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\AuthenticationDetails.kt",
+      "extension": ".kt",
+      "lines": 6,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\AutoSyncTimeframe.kt",
+      "extension": ".kt",
+      "lines": 13,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\Bookmark.kt",
+      "extension": ".kt",
+      "lines": 71,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\BookmarkCounts.kt",
+      "extension": ".kt",
+      "lines": 10,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\BookmarkHighlightGroup.kt",
+      "extension": ".kt",
+      "lines": 9,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\BookmarkListItem.kt",
+      "extension": ".kt",
+      "lines": 41,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\BookmarkMetadataUpdate.kt",
+      "extension": ".kt",
+      "lines": 11,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\BookmarkShareFormat.kt",
+      "extension": ".kt",
+      "lines": 5,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\CachedServerInfo.kt",
+      "extension": ".kt",
+      "lines": 7,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\Collection.kt",
+      "extension": ".kt",
+      "lines": 11,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\CollectionFilterAdapter.kt",
+      "extension": ".kt",
+      "lines": 153,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\CollectionSortOption.kt",
+      "extension": ".kt",
+      "lines": 11,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\DrawerPreset.kt",
+      "extension": ".kt",
+      "lines": 10,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\FilterFormState.kt",
+      "extension": ".kt",
+      "lines": 54,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\GalleryImage.kt",
+      "extension": ".kt",
+      "lines": 13,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\HighlightsSyncMetadata.kt",
+      "extension": ".kt",
+      "lines": 14,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\HighlightSummary.kt",
+      "extension": ".kt",
+      "lines": 12,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\ImageGalleryData.kt",
+      "extension": ".kt",
+      "lines": 8,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\LabelSearchPreferences.kt",
+      "extension": ".kt",
+      "lines": 15,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\LayoutMode.kt",
+      "extension": ".kt",
+      "lines": 6,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\OAuthDeviceAuthorizationState.kt",
+      "extension": ".kt",
+      "lines": 10,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\OpenWebPagesIn.kt",
+      "extension": ".kt",
+      "lines": 8,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\ProgressFilter.kt",
+      "extension": ".kt",
+      "lines": 6,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\SharedText.kt",
+      "extension": ".kt",
+      "lines": 7,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\SortOption.kt",
+      "extension": ".kt",
+      "lines": 15,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\SwipeAction.kt",
+      "extension": ".kt",
+      "lines": 7,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\SwipeConfig.kt",
+      "extension": ".kt",
+      "lines": 14,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\Template.kt",
+      "extension": ".kt",
+      "lines": 24,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\Theme.kt",
+      "extension": ".kt",
+      "lines": 17,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\TypographySettings.kt",
+      "extension": ".kt",
+      "lines": 115,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\model\\User.kt",
+      "extension": ".kt",
+      "lines": 4,
+      "package": "com.mydeck.app.domain.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\sync\\BookmarkMetadataSyncCoordinator.kt",
+      "extension": ".kt",
+      "lines": 60,
+      "package": "com.mydeck.app.domain.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\sync\\ConnectivityMonitor.kt",
+      "extension": ".kt",
+      "lines": 8,
+      "package": "com.mydeck.app.domain.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\sync\\ConnectivityMonitorImpl.kt",
+      "extension": ".kt",
+      "lines": 55,
+      "package": "com.mydeck.app.domain.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\sync\\ContentSyncPolicy.kt",
+      "extension": ".kt",
+      "lines": 36,
+      "package": "com.mydeck.app.domain.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\sync\\DateRangePreset.kt",
+      "extension": ".kt",
+      "lines": 9,
+      "package": "com.mydeck.app.domain.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\sync\\OfflinePolicyEvaluator.kt",
+      "extension": ".kt",
+      "lines": 163,
+      "package": "com.mydeck.app.domain.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\sync\\SyncScheduler.kt",
+      "extension": ".kt",
+      "lines": 11,
+      "package": "com.mydeck.app.domain.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\FreshnessMarkerUseCase.kt",
+      "extension": ".kt",
+      "lines": 35,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\FullSyncUseCase.kt",
+      "extension": ".kt",
+      "lines": 87,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\LoadArticleUseCase.kt",
+      "extension": ".kt",
+      "lines": 277,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\LoadBookmarksUseCase.kt",
+      "extension": ".kt",
+      "lines": 117,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\LoadContentPackageUseCase.kt",
+      "extension": ".kt",
+      "lines": 443,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\OAuthAuthorizationCodeUseCase.kt",
+      "extension": ".kt",
+      "lines": 150,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\OAuthClientConstants.kt",
+      "extension": ".kt",
+      "lines": 21,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\OAuthDeviceAuthorizationUseCase.kt",
+      "extension": ".kt",
+      "lines": 174,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\SaveBookmarkUseCase.kt",
+      "extension": ".kt",
+      "lines": 104,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\domain\\usecase\\UpdateBookmarkUseCase.kt",
+      "extension": ".kt",
+      "lines": 59,
+      "package": "com.mydeck.app.domain.usecase"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\AssetLoader.kt",
+      "extension": ".kt",
+      "lines": 19,
+      "package": "com.mydeck.app.io"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\Converters.kt",
+      "extension": ".kt",
+      "lines": 84,
+      "package": "com.mydeck.app.io.db"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\DatabaseModule.kt",
+      "extension": ".kt",
+      "lines": 89,
+      "package": "com.mydeck.app.io.db"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\MyDeckDatabase.kt",
+      "extension": ".kt",
+      "lines": 327,
+      "package": "com.mydeck.app.io.db"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\dao\\BookmarkDao.kt",
+      "extension": ".kt",
+      "lines": 880,
+      "package": "com.mydeck.app.io.db.dao"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\dao\\CachedAnnotationDao.kt",
+      "extension": ".kt",
+      "lines": 75,
+      "package": "com.mydeck.app.io.db.dao"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\dao\\CollectionDao.kt",
+      "extension": ".kt",
+      "lines": 20,
+      "package": "com.mydeck.app.io.db.dao"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\dao\\ContentPackageDao.kt",
+      "extension": ".kt",
+      "lines": 49,
+      "package": "com.mydeck.app.io.db.dao"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\dao\\PendingActionDao.kt",
+      "extension": ".kt",
+      "lines": 28,
+      "package": "com.mydeck.app.io.db.dao"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\dao\\QueuedBookmarkAddDao.kt",
+      "extension": ".kt",
+      "lines": 34,
+      "package": "com.mydeck.app.io.db.dao"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\ActionPayloads.kt",
+      "extension": ".kt",
+      "lines": 21,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\ArticleContentEntity.kt",
+      "extension": ".kt",
+      "lines": 18,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkAnnotationSyncMetadataEntity.kt",
+      "extension": ".kt",
+      "lines": 13,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkCountsEntity.kt",
+      "extension": ".kt",
+      "lines": 11,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkEntity.kt",
+      "extension": ".kt",
+      "lines": 82,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkListItemEntity.kt",
+      "extension": ".kt",
+      "lines": 33,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkWithArticleContent.kt",
+      "extension": ".kt",
+      "lines": 13,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\CachedAnnotationEntity.kt",
+      "extension": ".kt",
+      "lines": 27,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\CachedAnnotationHighlightEntity.kt",
+      "extension": ".kt",
+      "lines": 11,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\CollectionEntity.kt",
+      "extension": ".kt",
+      "lines": 25,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\ContentPackageEntity.kt",
+      "extension": ".kt",
+      "lines": 29,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\ContentResourceEntity.kt",
+      "extension": ".kt",
+      "lines": 25,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\PendingActionEntity.kt",
+      "extension": ".kt",
+      "lines": 27,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\QueuedBookmarkAddEntity.kt",
+      "extension": ".kt",
+      "lines": 23,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\RemoteAnnotationIdEntity.kt",
+      "extension": ".kt",
+      "lines": 7,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\RemoteBookmarkIdEntity.kt",
+      "extension": ".kt",
+      "lines": 10,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\db\\model\\ResourceEntity.kt",
+      "extension": ".kt",
+      "lines": 9,
+      "package": "com.mydeck.app.io.db.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\prefs\\AndroidKeyStoreCredentialCipher.kt",
+      "extension": ".kt",
+      "lines": 122,
+      "package": "com.mydeck.app.io.prefs"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\prefs\\CredentialCipher.kt",
+      "extension": ".kt",
+      "lines": 17,
+      "package": "com.mydeck.app.io.prefs"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\prefs\\CredentialStorage.kt",
+      "extension": ".kt",
+      "lines": 328,
+      "package": "com.mydeck.app.io.prefs"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\prefs\\LegacyEncryptedStore.kt",
+      "extension": ".kt",
+      "lines": 17,
+      "package": "com.mydeck.app.io.prefs"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\prefs\\SettingsDataStore.kt",
+      "extension": ".kt",
+      "lines": 166,
+      "package": "com.mydeck.app.io.prefs"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\prefs\\SettingsDataStoreImpl.kt",
+      "extension": ".kt",
+      "lines": 1212,
+      "package": "com.mydeck.app.io.prefs"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\prefs\\SyncStateKeys.kt",
+      "extension": ".kt",
+      "lines": 52,
+      "package": "com.mydeck.app.io.prefs"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\BaseUrlProvider.kt",
+      "extension": ".kt",
+      "lines": 30,
+      "package": "com.mydeck.app.io.rest"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\NetworkModule.kt",
+      "extension": ".kt",
+      "lines": 105,
+      "package": "com.mydeck.app.io.rest"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\ReadeckApi.kt",
+      "extension": ".kt",
+      "lines": 176,
+      "package": "com.mydeck.app.io.rest"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\ReadeckApiService.kt",
+      "extension": ".kt",
+      "lines": 0,
+      "package": ""
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\ReadeckHttpPolicyInterceptor.kt",
+      "extension": ".kt",
+      "lines": 34,
+      "package": "com.mydeck.app.io.rest"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\ServerReachabilityProbe.kt",
+      "extension": ".kt",
+      "lines": 37,
+      "package": "com.mydeck.app.io.rest"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\SuccessOnlyCacheStrategy.kt",
+      "extension": ".kt",
+      "lines": 29,
+      "package": "com.mydeck.app.io.rest"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\UrlInterceptor.kt",
+      "extension": ".kt",
+      "lines": 27,
+      "package": "com.mydeck.app.io.rest"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\auth\\AuthInterceptor.kt",
+      "extension": ".kt",
+      "lines": 25,
+      "package": "com.mydeck.app.io.rest.auth"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\auth\\NotificationHelper.kt",
+      "extension": ".kt",
+      "lines": 15,
+      "package": "com.mydeck.app.io.rest.auth"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\auth\\NotificationUtil.kt",
+      "extension": ".kt",
+      "lines": 49,
+      "package": "com.mydeck.app.io.rest.auth"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\auth\\TokenManager.kt",
+      "extension": ".kt",
+      "lines": 10,
+      "package": "com.mydeck.app.io.rest.auth"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\AnnotationCache.kt",
+      "extension": ".kt",
+      "lines": 34,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\AnnotationDto.kt",
+      "extension": ".kt",
+      "lines": 28,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\AnnotationSummaryDto.kt",
+      "extension": ".kt",
+      "lines": 30,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\BookmarkDto.kt",
+      "extension": ".kt",
+      "lines": 68,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\CollectionDto.kt",
+      "extension": ".kt",
+      "lines": 36,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\CreateBookmarkDto.kt",
+      "extension": ".kt",
+      "lines": 8,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\CreateCollectionDto.kt",
+      "extension": ".kt",
+      "lines": 32,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\EditBookmarkDto.kt",
+      "extension": ".kt",
+      "lines": 31,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\EditBookmarkErrorDto.kt",
+      "extension": ".kt",
+      "lines": 23,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\EditBookmarkResponseDto.kt",
+      "extension": ".kt",
+      "lines": 22,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthAuthCodeTokenRequestDto.kt",
+      "extension": ".kt",
+      "lines": 12,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthClientRegistrationRequestDto.kt",
+      "extension": ".kt",
+      "lines": 20,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthClientRegistrationResponseDto.kt",
+      "extension": ".kt",
+      "lines": 26,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthDeviceAuthorizationRequestDto.kt",
+      "extension": ".kt",
+      "lines": 10,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthDeviceAuthorizationResponseDto.kt",
+      "extension": ".kt",
+      "lines": 18,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthErrorDto.kt",
+      "extension": ".kt",
+      "lines": 10,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthRevokeRequestDto.kt",
+      "extension": ".kt",
+      "lines": 8,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthTokenRequestDto.kt",
+      "extension": ".kt",
+      "lines": 12,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthTokenResponseDto.kt",
+      "extension": ".kt",
+      "lines": 14,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\ServerInfoDto.kt",
+      "extension": ".kt",
+      "lines": 19,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\StatusMessageDto.kt",
+      "extension": ".kt",
+      "lines": 7,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\SyncRequest.kt",
+      "extension": ".kt",
+      "lines": 15,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\SyncStatusDto.kt",
+      "extension": ".kt",
+      "lines": 8,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\model\\UserProfileDto.kt",
+      "extension": ".kt",
+      "lines": 44,
+      "package": "com.mydeck.app.io.rest.model"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\sync\\BookmarkSyncPackage.kt",
+      "extension": ".kt",
+      "lines": 20,
+      "package": "com.mydeck.app.io.rest.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\sync\\MultipartSyncClient.kt",
+      "extension": ".kt",
+      "lines": 119,
+      "package": "com.mydeck.app.io.rest.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\io\\rest\\sync\\MultipartSyncParser.kt",
+      "extension": ".kt",
+      "lines": 281,
+      "package": "com.mydeck.app.io.rest.sync"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\about\\AboutScreen.kt",
+      "extension": ".kt",
+      "lines": 591,
+      "package": "com.mydeck.app.ui.about"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\about\\AboutViewModel.kt",
+      "extension": ".kt",
+      "lines": 167,
+      "package": "com.mydeck.app.ui.about"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\collections\\CollectionEditorSheet.kt",
+      "extension": ".kt",
+      "lines": 112,
+      "package": "com.mydeck.app.ui.collections"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\collections\\CollectionsScreen.kt",
+      "extension": ".kt",
+      "lines": 260,
+      "package": "com.mydeck.app.ui.collections"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\components\\BottomSheetDismiss.kt",
+      "extension": ".kt",
+      "lines": 12,
+      "package": "com.mydeck.app.ui.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\components\\FilterBar.kt",
+      "extension": ".kt",
+      "lines": 207,
+      "package": "com.mydeck.app.ui.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\components\\FilterBottomSheet.kt",
+      "extension": ".kt",
+      "lines": 857,
+      "package": "com.mydeck.app.ui.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\components\\ImageComponents.kt",
+      "extension": ".kt",
+      "lines": 31,
+      "package": "com.mydeck.app.ui.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\components\\LongPressContextMenuDialog.kt",
+      "extension": ".kt",
+      "lines": 132,
+      "package": "com.mydeck.app.ui.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\components\\MyDeckBrandHeader.kt",
+      "extension": ".kt",
+      "lines": 60,
+      "package": "com.mydeck.app.ui.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\components\\ShareBookmarkChooser.kt",
+      "extension": ".kt",
+      "lines": 16,
+      "package": "com.mydeck.app.ui.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\components\\VerticalScrollbar.kt",
+      "extension": ".kt",
+      "lines": 211,
+      "package": "com.mydeck.app.ui.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\AnnotationColors.kt",
+      "extension": ".kt",
+      "lines": 11,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\AnnotationEditSheet.kt",
+      "extension": ".kt",
+      "lines": 256,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\AnnotationsBottomSheet.kt",
+      "extension": ".kt",
+      "lines": 159,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\AutoScrollSpeed.kt",
+      "extension": ".kt",
+      "lines": 65,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\BookmarkDetailScreen.kt",
+      "extension": ".kt",
+      "lines": 2526,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\BookmarkDetailsDialog.kt",
+      "extension": ".kt",
+      "lines": 824,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\BookmarkDetailViewModel.kt",
+      "extension": ".kt",
+      "lines": 2301,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\BookmarkMetadataEditorDialog.kt",
+      "extension": ".kt",
+      "lines": 342,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\ContentMode.kt",
+      "extension": ".kt",
+      "lines": 5,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\ImageGalleryOverlay.kt",
+      "extension": ".kt",
+      "lines": 321,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\ReaderPageTurnController.kt",
+      "extension": ".kt",
+      "lines": 22,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\ReaderSettingsBottomSheet.kt",
+      "extension": ".kt",
+      "lines": 1331,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\TypographyUtils.kt",
+      "extension": ".kt",
+      "lines": 38,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewAnnotationBridge.kt",
+      "extension": ".kt",
+      "lines": 493,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewAnnotationMarkup.kt",
+      "extension": ".kt",
+      "lines": 236,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewAnnotationTapBridge.kt",
+      "extension": ".kt",
+      "lines": 27,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewEndSentinelBridge.kt",
+      "extension": ".kt",
+      "lines": 44,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewImageBridge.kt",
+      "extension": ".kt",
+      "lines": 161,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewIntrapageLinkBridge.kt",
+      "extension": ".kt",
+      "lines": 60,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewPaginationBridge.kt",
+      "extension": ".kt",
+      "lines": 490,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewReaderTapBridge.kt",
+      "extension": ".kt",
+      "lines": 71,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewScrollBridge.kt",
+      "extension": ".kt",
+      "lines": 74,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewSearchBridge.kt",
+      "extension": ".kt",
+      "lines": 143,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewSelectionScopeBridge.kt",
+      "extension": ".kt",
+      "lines": 44,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewThemeBridge.kt",
+      "extension": ".kt",
+      "lines": 64,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\WebViewTypographyBridge.kt",
+      "extension": ".kt",
+      "lines": 122,
+      "package": "com.mydeck.app.ui.detail"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\ArticleSearchBar.kt",
+      "extension": ".kt",
+      "lines": 138,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\AutoScrollControlBar.kt",
+      "extension": ".kt",
+      "lines": 79,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\BookmarkDetailMenu.kt",
+      "extension": ".kt",
+      "lines": 273,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\BookmarkDetailTopBar.kt",
+      "extension": ".kt",
+      "lines": 224,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\BookmarkDetailWebViews.kt",
+      "extension": ".kt",
+      "lines": 1492,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\BookmarkLabelsEditorSheet.kt",
+      "extension": ".kt",
+      "lines": 57,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\PagedGestureHintOverlay.kt",
+      "extension": ".kt",
+      "lines": 271,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\PagedProgressLane.kt",
+      "extension": ".kt",
+      "lines": 159,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\ReaderActionFooter.kt",
+      "extension": ".kt",
+      "lines": 236,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\detail\\components\\ReaderEndOfArticleMarker.kt",
+      "extension": ".kt",
+      "lines": 67,
+      "package": "com.mydeck.app.ui.detail.components"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\drawable\\ReadeckPlaceholderDrawable.kt",
+      "extension": ".kt",
+      "lines": 70,
+      "package": "com.mydeck.app.ui.drawable"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\highlights\\HighlightsScreen.kt",
+      "extension": ".kt",
+      "lines": 690,
+      "package": "com.mydeck.app.ui.highlights"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\highlights\\HighlightsViewModel.kt",
+      "extension": ".kt",
+      "lines": 406,
+      "package": "com.mydeck.app.ui.highlights"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\list\\AddBookmarkSheet.kt",
+      "extension": ".kt",
+      "lines": 392,
+      "package": "com.mydeck.app.ui.list"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\list\\BookmarkCard.kt",
+      "extension": ".kt",
+      "lines": 2276,
+      "package": "com.mydeck.app.ui.list"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\list\\BookmarkListScreen.kt",
+      "extension": ".kt",
+      "lines": 1981,
+      "package": "com.mydeck.app.ui.list"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\list\\BookmarkListViewModel.kt",
+      "extension": ".kt",
+      "lines": 1167,
+      "package": "com.mydeck.app.ui.list"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\list\\LabelsBottomSheet.kt",
+      "extension": ".kt",
+      "lines": 607,
+      "package": "com.mydeck.app.ui.list"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\list\\LabelSearchSettingsViewModel.kt",
+      "extension": ".kt",
+      "lines": 32,
+      "package": "com.mydeck.app.ui.list"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\list\\SheetMode.kt",
+      "extension": ".kt",
+      "lines": 10,
+      "package": "com.mydeck.app.ui.list"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\list\\SwipeableCardContainer.kt",
+      "extension": ".kt",
+      "lines": 321,
+      "package": "com.mydeck.app.ui.list"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\login\\DeviceAuthorizationScreen.kt",
+      "extension": ".kt",
+      "lines": 158,
+      "package": "com.mydeck.app.ui.login"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\migration\\HttpUrlMigrationLoginCoordinator.kt",
+      "extension": ".kt",
+      "lines": 15,
+      "package": "com.mydeck.app.ui.migration"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\migration\\HttpUrlMigrationScreen.kt",
+      "extension": ".kt",
+      "lines": 198,
+      "package": "com.mydeck.app.ui.migration"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\migration\\HttpUrlMigrationViewModel.kt",
+      "extension": ".kt",
+      "lines": 93,
+      "package": "com.mydeck.app.ui.migration"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\navigation\\Routes.kt",
+      "extension": ".kt",
+      "lines": 48,
+      "package": "com.mydeck.app.ui.navigation"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\AccountSettingsScreen.kt",
+      "extension": ".kt",
+      "lines": 284,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\AccountSettingsViewModel.kt",
+      "extension": ".kt",
+      "lines": 451,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\AppearanceSettingsScreen.kt",
+      "extension": ".kt",
+      "lines": 283,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\AppearanceSettingsViewModel.kt",
+      "extension": ".kt",
+      "lines": 99,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\AutoSyncTimeframeDialog.kt",
+      "extension": ".kt",
+      "lines": 110,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\BookmarksSettingsScreen.kt",
+      "extension": ".kt",
+      "lines": 359,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\BookmarksSettingsViewModel.kt",
+      "extension": ".kt",
+      "lines": 92,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\FontLicensesScreen.kt",
+      "extension": ".kt",
+      "lines": 167,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\HttpUrlWarningText.kt",
+      "extension": ".kt",
+      "lines": 33,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\LogViewScreen.kt",
+      "extension": ".kt",
+      "lines": 397,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\LogViewViewModel.kt",
+      "extension": ".kt",
+      "lines": 167,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\OpenSourceLibrariesScreen.kt",
+      "extension": ".kt",
+      "lines": 122,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\OpenSourceLibrariesViewModel.kt",
+      "extension": ".kt",
+      "lines": 18,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\ReadingSettingsScreen.kt",
+      "extension": ".kt",
+      "lines": 408,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\ReadingSettingsViewModel.kt",
+      "extension": ".kt",
+      "lines": 131,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\SettingsLabels.kt",
+      "extension": ".kt",
+      "lines": 37,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\SettingsScreen.kt",
+      "extension": ".kt",
+      "lines": 237,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\SettingsViewModel.kt",
+      "extension": ".kt",
+      "lines": 89,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\SyncSettingsScreen.kt",
+      "extension": ".kt",
+      "lines": 954,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\SyncSettingsViewModel.kt",
+      "extension": ".kt",
+      "lines": 581,
+      "package": "com.mydeck.app.ui.settings"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\settings\\composables\\SettingsSectionHeader.kt",
+      "extension": ".kt",
+      "lines": 32,
+      "package": "com.mydeck.app.ui.settings.composables"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\share\\ShareActivity.kt",
+      "extension": ".kt",
+      "lines": 283,
+      "package": "com.mydeck.app.ui.share"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\shell\\AppDrawerContent.kt",
+      "extension": ".kt",
+      "lines": 466,
+      "package": "com.mydeck.app.ui.shell"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\shell\\AppNavigationRailContent.kt",
+      "extension": ".kt",
+      "lines": 124,
+      "package": "com.mydeck.app.ui.shell"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\shell\\AppShell.kt",
+      "extension": ".kt",
+      "lines": 781,
+      "package": "com.mydeck.app.ui.shell"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\shell\\QueuedAddsSheet.kt",
+      "extension": ".kt",
+      "lines": 155,
+      "package": "com.mydeck.app.ui.shell"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\shell\\QueuedAddsViewModel.kt",
+      "extension": ".kt",
+      "lines": 32,
+      "package": "com.mydeck.app.ui.shell"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\theme\\AppColorSchemes.kt",
+      "extension": ".kt",
+      "lines": 134,
+      "package": "com.mydeck.app.ui.theme"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\theme\\ReaderThemeCss.kt",
+      "extension": ".kt",
+      "lines": 244,
+      "package": "com.mydeck.app.ui.theme"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\theme\\Theme.kt",
+      "extension": ".kt",
+      "lines": 53,
+      "package": "com.mydeck.app.ui.theme"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\theme\\Type.kt",
+      "extension": ".kt",
+      "lines": 43,
+      "package": "com.mydeck.app.ui.theme"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\theme\\sepia\\Color.kt",
+      "extension": ".kt",
+      "lines": 37,
+      "package": "com.mydeck.app.ui.theme.sepia"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\theme\\sepia\\Theme.kt",
+      "extension": ".kt",
+      "lines": 39,
+      "package": "com.mydeck.app.ui.theme.sepia"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\userguide\\GuideSequentialNavigation.kt",
+      "extension": ".kt",
+      "lines": 20,
+      "package": "com.mydeck.app.ui.userguide"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\userguide\\MarkdownAssetLoader.kt",
+      "extension": ".kt",
+      "lines": 199,
+      "package": "com.mydeck.app.ui.userguide"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\userguide\\MarkdownRenderer.kt",
+      "extension": ".kt",
+      "lines": 131,
+      "package": "com.mydeck.app.ui.userguide"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\userguide\\UserGuideIndexScreen.kt",
+      "extension": ".kt",
+      "lines": 282,
+      "package": "com.mydeck.app.ui.userguide"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\userguide\\UserGuideSectionScreen.kt",
+      "extension": ".kt",
+      "lines": 387,
+      "package": "com.mydeck.app.ui.userguide"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\userguide\\UserGuideViewModel.kt",
+      "extension": ".kt",
+      "lines": 133,
+      "package": "com.mydeck.app.ui.userguide"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\welcome\\WelcomeScreen.kt",
+      "extension": ".kt",
+      "lines": 210,
+      "package": "com.mydeck.app.ui.welcome"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\whatsnew\\WelcomeGuideNudgeDialog.kt",
+      "extension": ".kt",
+      "lines": 28,
+      "package": "com.mydeck.app.ui.whatsnew"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewAssetLoader.kt",
+      "extension": ".kt",
+      "lines": 99,
+      "package": "com.mydeck.app.ui.whatsnew"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewHistoryScreen.kt",
+      "extension": ".kt",
+      "lines": 98,
+      "package": "com.mydeck.app.ui.whatsnew"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewHistoryViewModel.kt",
+      "extension": ".kt",
+      "lines": 35,
+      "package": "com.mydeck.app.ui.whatsnew"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewSheet.kt",
+      "extension": ".kt",
+      "lines": 98,
+      "package": "com.mydeck.app.ui.whatsnew"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewViewModel.kt",
+      "extension": ".kt",
+      "lines": 68,
+      "package": "com.mydeck.app.ui.whatsnew"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\util\\AppVersion.kt",
+      "extension": ".kt",
+      "lines": 20,
+      "package": "com.mydeck.app.util"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\util\\BookmarkDebugExporter.kt",
+      "extension": ".kt",
+      "lines": 201,
+      "package": "com.mydeck.app.util"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\util\\BookmarkShareFormatter.kt",
+      "extension": ".kt",
+      "lines": 20,
+      "package": "com.mydeck.app.util"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\util\\FileLoggerTree.kt",
+      "extension": ".kt",
+      "lines": 80,
+      "package": "com.mydeck.app.util"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\util\\LoggerUtil.kt",
+      "extension": ".kt",
+      "lines": 102,
+      "package": "com.mydeck.app.util"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\util\\PkceUtil.kt",
+      "extension": ".kt",
+      "lines": 47,
+      "package": "com.mydeck.app.util"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\util\\Utils.kt",
+      "extension": ".kt",
+      "lines": 99,
+      "package": "com.mydeck.app.util"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\ActionSyncWorker.kt",
+      "extension": ".kt",
+      "lines": 51,
+      "package": "com.mydeck.app.worker"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\BatchArticleLoadWorker.kt",
+      "extension": ".kt",
+      "lines": 357,
+      "package": "com.mydeck.app.worker"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\CustomWorkManagerInitializer.kt",
+      "extension": ".kt",
+      "lines": 33,
+      "package": "com.mydeck.app.worker"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\DateRangeContentSyncWorker.kt",
+      "extension": ".kt",
+      "lines": 81,
+      "package": "com.mydeck.app.worker"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\DrainQueuedAddsWorker.kt",
+      "extension": ".kt",
+      "lines": 113,
+      "package": "com.mydeck.app.worker"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\FullSyncWorker.kt",
+      "extension": ".kt",
+      "lines": 315,
+      "package": "com.mydeck.app.worker"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\LoadBookmarksWorker.kt",
+      "extension": ".kt",
+      "lines": 347,
+      "package": "com.mydeck.app.worker"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\OfflineContentForegroundInfo.kt",
+      "extension": ".kt",
+      "lines": 35,
+      "package": "com.mydeck.app.worker"
+    },
+    {
+      "path": "java\\com\\mydeck\\app\\worker\\WorkManagerSyncScheduler.kt",
+      "extension": ".kt",
+      "lines": 91,
+      "package": "com.mydeck.app.worker"
+    }
+  ],
+  "statistics": {
+    "total_files": 274,
+    "total_lines": 47609,
+    "kotlin_files": 274,
+    "java_files": 0,
+    "average_lines_per_file": 173
+  },
+  "components": {
+    "Activity": [
+      "java\\com\\mydeck\\app\\MainActivity.kt",
+      "java\\com\\mydeck\\app\\ui\\share\\ShareActivity.kt"
+    ]
+  },
+  "dependencies": {
+    "Coroutines": 77,
+    "Lifecycle": 22,
+    "Room": 23,
+    "Retrofit": 4
+  },
+  "complexity": {
+    "java\\com\\mydeck\\app\\AppModule.kt": 3,
+    "java\\com\\mydeck\\app\\MainActivity.kt": 29,
+    "java\\com\\mydeck\\app\\MainViewModel.kt": 7,
+    "java\\com\\mydeck\\app\\MyDeckApplication.kt": 28,
+    "java\\com\\mydeck\\app\\coroutine\\ApplicationScope.kt": 3,
+    "java\\com\\mydeck\\app\\coroutine\\IoDispatcher.kt": 3,
+    "java\\com\\mydeck\\app\\di\\ViewModelModule.kt": 0,
+    "java\\com\\mydeck\\app\\domain\\BookmarkCreateException.kt": 11,
+    "java\\com\\mydeck\\app\\domain\\BookmarkFlagsApplier.kt": 10,
+    "java\\com\\mydeck\\app\\domain\\BookmarkRepository.kt": 48,
+    "java\\com\\mydeck\\app\\domain\\BookmarkRepositoryImpl.kt": 170,
+    "java\\com\\mydeck\\app\\domain\\CollectionRepository.kt": 0,
+    "java\\com\\mydeck\\app\\domain\\CollectionRepositoryImpl.kt": 18,
+    "java\\com\\mydeck\\app\\domain\\HighlightsRepository.kt": 72,
+    "java\\com\\mydeck\\app\\domain\\OAuthCallbackRepository.kt": 12,
+    "java\\com\\mydeck\\app\\domain\\UserRepository.kt": 18,
+    "java\\com\\mydeck\\app\\domain\\UserRepositoryImpl.kt": 28,
+    "java\\com\\mydeck\\app\\domain\\content\\AnnotationHtmlEnricher.kt": 38,
+    "java\\com\\mydeck\\app\\domain\\content\\AnnotationHtmlParser.kt": 9,
+    "java\\com\\mydeck\\app\\domain\\content\\AnnotationMarkup.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\content\\ContentPackageManager.kt": 116,
+    "java\\com\\mydeck\\app\\domain\\content\\ContentSource.kt": 8,
+    "java\\com\\mydeck\\app\\domain\\content\\OfflineContentForm.kt": 25,
+    "java\\com\\mydeck\\app\\domain\\content\\OfflineContentPathHandler.kt": 18,
+    "java\\com\\mydeck\\app\\domain\\mapper\\BookmarkMapper.kt": 16,
+    "java\\com\\mydeck\\app\\domain\\model\\Annotation.kt": 6,
+    "java\\com\\mydeck\\app\\domain\\model\\AppAppearance.kt": 23,
+    "java\\com\\mydeck\\app\\domain\\model\\AuthenticationDetails.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\AutoSyncTimeframe.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\Bookmark.kt": 18,
+    "java\\com\\mydeck\\app\\domain\\model\\BookmarkCounts.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\BookmarkHighlightGroup.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\BookmarkListItem.kt": 8,
+    "java\\com\\mydeck\\app\\domain\\model\\BookmarkMetadataUpdate.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\BookmarkShareFormat.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\CachedServerInfo.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\Collection.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\CollectionFilterAdapter.kt": 16,
+    "java\\com\\mydeck\\app\\domain\\model\\CollectionSortOption.kt": 5,
+    "java\\com\\mydeck\\app\\domain\\model\\DrawerPreset.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\FilterFormState.kt": 5,
+    "java\\com\\mydeck\\app\\domain\\model\\GalleryImage.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\HighlightsSyncMetadata.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\HighlightSummary.kt": 4,
+    "java\\com\\mydeck\\app\\domain\\model\\ImageGalleryData.kt": 7,
+    "java\\com\\mydeck\\app\\domain\\model\\LabelSearchPreferences.kt": 6,
+    "java\\com\\mydeck\\app\\domain\\model\\LayoutMode.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\OAuthDeviceAuthorizationState.kt": 5,
+    "java\\com\\mydeck\\app\\domain\\model\\OpenWebPagesIn.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\ProgressFilter.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\SharedText.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\SortOption.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\SwipeAction.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\SwipeConfig.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\model\\Template.kt": 7,
+    "java\\com\\mydeck\\app\\domain\\model\\Theme.kt": 6,
+    "java\\com\\mydeck\\app\\domain\\model\\TypographySettings.kt": 33,
+    "java\\com\\mydeck\\app\\domain\\model\\User.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\sync\\BookmarkMetadataSyncCoordinator.kt": 11,
+    "java\\com\\mydeck\\app\\domain\\sync\\ConnectivityMonitor.kt": 0,
+    "java\\com\\mydeck\\app\\domain\\sync\\ConnectivityMonitorImpl.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\sync\\ContentSyncPolicy.kt": 15,
+    "java\\com\\mydeck\\app\\domain\\sync\\DateRangePreset.kt": 3,
+    "java\\com\\mydeck\\app\\domain\\sync\\OfflinePolicyEvaluator.kt": 38,
+    "java\\com\\mydeck\\app\\domain\\sync\\SyncScheduler.kt": 6,
+    "java\\com\\mydeck\\app\\domain\\usecase\\FreshnessMarkerUseCase.kt": 12,
+    "java\\com\\mydeck\\app\\domain\\usecase\\FullSyncUseCase.kt": 4,
+    "java\\com\\mydeck\\app\\domain\\usecase\\LoadArticleUseCase.kt": 116,
+    "java\\com\\mydeck\\app\\domain\\usecase\\LoadBookmarksUseCase.kt": 31,
+    "java\\com\\mydeck\\app\\domain\\usecase\\LoadContentPackageUseCase.kt": 179,
+    "java\\com\\mydeck\\app\\domain\\usecase\\OAuthAuthorizationCodeUseCase.kt": 43,
+    "java\\com\\mydeck\\app\\domain\\usecase\\OAuthClientConstants.kt": 8,
+    "java\\com\\mydeck\\app\\domain\\usecase\\OAuthDeviceAuthorizationUseCase.kt": 68,
+    "java\\com\\mydeck\\app\\domain\\usecase\\SaveBookmarkUseCase.kt": 18,
+    "java\\com\\mydeck\\app\\domain\\usecase\\UpdateBookmarkUseCase.kt": 14,
+    "java\\com\\mydeck\\app\\io\\AssetLoader.kt": 4,
+    "java\\com\\mydeck\\app\\io\\db\\Converters.kt": 21,
+    "java\\com\\mydeck\\app\\io\\db\\DatabaseModule.kt": 0,
+    "java\\com\\mydeck\\app\\io\\db\\MyDeckDatabase.kt": 13,
+    "java\\com\\mydeck\\app\\io\\db\\dao\\BookmarkDao.kt": 93,
+    "java\\com\\mydeck\\app\\io\\db\\dao\\CachedAnnotationDao.kt": 0,
+    "java\\com\\mydeck\\app\\io\\db\\dao\\CollectionDao.kt": 0,
+    "java\\com\\mydeck\\app\\io\\db\\dao\\ContentPackageDao.kt": 6,
+    "java\\com\\mydeck\\app\\io\\db\\dao\\PendingActionDao.kt": 0,
+    "java\\com\\mydeck\\app\\io\\db\\dao\\QueuedBookmarkAddDao.kt": 9,
+    "java\\com\\mydeck\\app\\io\\db\\model\\ActionPayloads.kt": 15,
+    "java\\com\\mydeck\\app\\io\\db\\model\\ArticleContentEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkAnnotationSyncMetadataEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkCountsEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkEntity.kt": 18,
+    "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkListItemEntity.kt": 9,
+    "java\\com\\mydeck\\app\\io\\db\\model\\BookmarkWithArticleContent.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\CachedAnnotationEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\CachedAnnotationHighlightEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\CollectionEntity.kt": 5,
+    "java\\com\\mydeck\\app\\io\\db\\model\\ContentPackageEntity.kt": 7,
+    "java\\com\\mydeck\\app\\io\\db\\model\\ContentResourceEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\PendingActionEntity.kt": 6,
+    "java\\com\\mydeck\\app\\io\\db\\model\\QueuedBookmarkAddEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\RemoteAnnotationIdEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\RemoteBookmarkIdEntity.kt": 3,
+    "java\\com\\mydeck\\app\\io\\db\\model\\ResourceEntity.kt": 6,
+    "java\\com\\mydeck\\app\\io\\prefs\\AndroidKeyStoreCredentialCipher.kt": 9,
+    "java\\com\\mydeck\\app\\io\\prefs\\CredentialCipher.kt": 11,
+    "java\\com\\mydeck\\app\\io\\prefs\\CredentialStorage.kt": 120,
+    "java\\com\\mydeck\\app\\io\\prefs\\LegacyEncryptedStore.kt": 0,
+    "java\\com\\mydeck\\app\\io\\prefs\\SettingsDataStore.kt": 14,
+    "java\\com\\mydeck\\app\\io\\prefs\\SettingsDataStoreImpl.kt": 63,
+    "java\\com\\mydeck\\app\\io\\prefs\\SyncStateKeys.kt": 0,
+    "java\\com\\mydeck\\app\\io\\rest\\BaseUrlProvider.kt": 7,
+    "java\\com\\mydeck\\app\\io\\rest\\NetworkModule.kt": 1,
+    "java\\com\\mydeck\\app\\io\\rest\\ReadeckApi.kt": 13,
+    "java\\com\\mydeck\\app\\io\\rest\\ReadeckApiService.kt": 0,
+    "java\\com\\mydeck\\app\\io\\rest\\ReadeckHttpPolicyInterceptor.kt": 10,
+    "java\\com\\mydeck\\app\\io\\rest\\ServerReachabilityProbe.kt": 9,
+    "java\\com\\mydeck\\app\\io\\rest\\SuccessOnlyCacheStrategy.kt": 5,
+    "java\\com\\mydeck\\app\\io\\rest\\UrlInterceptor.kt": 4,
+    "java\\com\\mydeck\\app\\io\\rest\\auth\\AuthInterceptor.kt": 5,
+    "java\\com\\mydeck\\app\\io\\rest\\auth\\NotificationHelper.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\auth\\NotificationUtil.kt": 8,
+    "java\\com\\mydeck\\app\\io\\rest\\auth\\TokenManager.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\AnnotationCache.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\AnnotationDto.kt": 9,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\AnnotationSummaryDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\BookmarkDto.kt": 12,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\CollectionDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\CreateBookmarkDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\CreateCollectionDto.kt": 5,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\EditBookmarkDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\EditBookmarkErrorDto.kt": 6,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\EditBookmarkResponseDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthAuthCodeTokenRequestDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthClientRegistrationRequestDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthClientRegistrationResponseDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthDeviceAuthorizationRequestDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthDeviceAuthorizationResponseDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthErrorDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthRevokeRequestDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthTokenRequestDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\OAuthTokenResponseDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\ServerInfoDto.kt": 6,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\StatusMessageDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\SyncRequest.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\SyncStatusDto.kt": 3,
+    "java\\com\\mydeck\\app\\io\\rest\\model\\UserProfileDto.kt": 15,
+    "java\\com\\mydeck\\app\\io\\rest\\sync\\BookmarkSyncPackage.kt": 8,
+    "java\\com\\mydeck\\app\\io\\rest\\sync\\MultipartSyncClient.kt": 38,
+    "java\\com\\mydeck\\app\\io\\rest\\sync\\MultipartSyncParser.kt": 72,
+    "java\\com\\mydeck\\app\\ui\\about\\AboutScreen.kt": 23,
+    "java\\com\\mydeck\\app\\ui\\about\\AboutViewModel.kt": 20,
+    "java\\com\\mydeck\\app\\ui\\collections\\CollectionEditorSheet.kt": 3,
+    "java\\com\\mydeck\\app\\ui\\collections\\CollectionsScreen.kt": 13,
+    "java\\com\\mydeck\\app\\ui\\components\\BottomSheetDismiss.kt": 1,
+    "java\\com\\mydeck\\app\\ui\\components\\FilterBar.kt": 56,
+    "java\\com\\mydeck\\app\\ui\\components\\FilterBottomSheet.kt": 46,
+    "java\\com\\mydeck\\app\\ui\\components\\ImageComponents.kt": 2,
+    "java\\com\\mydeck\\app\\ui\\components\\LongPressContextMenuDialog.kt": 9,
+    "java\\com\\mydeck\\app\\ui\\components\\MyDeckBrandHeader.kt": 0,
+    "java\\com\\mydeck\\app\\ui\\components\\ShareBookmarkChooser.kt": 1,
+    "java\\com\\mydeck\\app\\ui\\components\\VerticalScrollbar.kt": 8,
+    "java\\com\\mydeck\\app\\ui\\detail\\AnnotationColors.kt": 2,
+    "java\\com\\mydeck\\app\\ui\\detail\\AnnotationEditSheet.kt": 22,
+    "java\\com\\mydeck\\app\\ui\\detail\\AnnotationsBottomSheet.kt": 4,
+    "java\\com\\mydeck\\app\\ui\\detail\\AutoScrollSpeed.kt": 21,
+    "java\\com\\mydeck\\app\\ui\\detail\\BookmarkDetailScreen.kt": 329,
+    "java\\com\\mydeck\\app\\ui\\detail\\BookmarkDetailsDialog.kt": 26,
+    "java\\com\\mydeck\\app\\ui\\detail\\BookmarkDetailViewModel.kt": 489,
+    "java\\com\\mydeck\\app\\ui\\detail\\BookmarkMetadataEditorDialog.kt": 6,
+    "java\\com\\mydeck\\app\\ui\\detail\\ContentMode.kt": 3,
+    "java\\com\\mydeck\\app\\ui\\detail\\ImageGalleryOverlay.kt": 25,
+    "java\\com\\mydeck\\app\\ui\\detail\\ReaderPageTurnController.kt": 12,
+    "java\\com\\mydeck\\app\\ui\\detail\\ReaderSettingsBottomSheet.kt": 96,
+    "java\\com\\mydeck\\app\\ui\\detail\\TypographyUtils.kt": 2,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewAnnotationBridge.kt": 87,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewAnnotationMarkup.kt": 59,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewAnnotationTapBridge.kt": 5,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewEndSentinelBridge.kt": 7,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewImageBridge.kt": 40,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewIntrapageLinkBridge.kt": 28,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewPaginationBridge.kt": 170,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewReaderTapBridge.kt": 18,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewScrollBridge.kt": 16,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewSearchBridge.kt": 20,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewSelectionScopeBridge.kt": 13,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewThemeBridge.kt": 10,
+    "java\\com\\mydeck\\app\\ui\\detail\\WebViewTypographyBridge.kt": 35,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\ArticleSearchBar.kt": 10,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\AutoScrollControlBar.kt": 6,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\BookmarkDetailMenu.kt": 36,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\BookmarkDetailTopBar.kt": 19,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\BookmarkDetailWebViews.kt": 258,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\BookmarkLabelsEditorSheet.kt": 0,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\PagedGestureHintOverlay.kt": 31,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\PagedProgressLane.kt": 17,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\ReaderActionFooter.kt": 14,
+    "java\\com\\mydeck\\app\\ui\\detail\\components\\ReaderEndOfArticleMarker.kt": 6,
+    "java\\com\\mydeck\\app\\ui\\drawable\\ReadeckPlaceholderDrawable.kt": 15,
+    "java\\com\\mydeck\\app\\ui\\highlights\\HighlightsScreen.kt": 38,
+    "java\\com\\mydeck\\app\\ui\\highlights\\HighlightsViewModel.kt": 53,
+    "java\\com\\mydeck\\app\\ui\\list\\AddBookmarkSheet.kt": 32,
+    "java\\com\\mydeck\\app\\ui\\list\\BookmarkCard.kt": 146,
+    "java\\com\\mydeck\\app\\ui\\list\\BookmarkListScreen.kt": 247,
+    "java\\com\\mydeck\\app\\ui\\list\\BookmarkListViewModel.kt": 254,
+    "java\\com\\mydeck\\app\\ui\\list\\LabelsBottomSheet.kt": 59,
+    "java\\com\\mydeck\\app\\ui\\list\\LabelSearchSettingsViewModel.kt": 7,
+    "java\\com\\mydeck\\app\\ui\\list\\SheetMode.kt": 6,
+    "java\\com\\mydeck\\app\\ui\\list\\SwipeableCardContainer.kt": 63,
+    "java\\com\\mydeck\\app\\ui\\login\\DeviceAuthorizationScreen.kt": 7,
+    "java\\com\\mydeck\\app\\ui\\migration\\HttpUrlMigrationLoginCoordinator.kt": 3,
+    "java\\com\\mydeck\\app\\ui\\migration\\HttpUrlMigrationScreen.kt": 1,
+    "java\\com\\mydeck\\app\\ui\\migration\\HttpUrlMigrationViewModel.kt": 12,
+    "java\\com\\mydeck\\app\\ui\\navigation\\Routes.kt": 19,
+    "java\\com\\mydeck\\app\\ui\\settings\\AccountSettingsScreen.kt": 14,
+    "java\\com\\mydeck\\app\\ui\\settings\\AccountSettingsViewModel.kt": 64,
+    "java\\com\\mydeck\\app\\ui\\settings\\AppearanceSettingsScreen.kt": 6,
+    "java\\com\\mydeck\\app\\ui\\settings\\AppearanceSettingsViewModel.kt": 9,
+    "java\\com\\mydeck\\app\\ui\\settings\\AutoSyncTimeframeDialog.kt": 0,
+    "java\\com\\mydeck\\app\\ui\\settings\\BookmarksSettingsScreen.kt": 14,
+    "java\\com\\mydeck\\app\\ui\\settings\\BookmarksSettingsViewModel.kt": 9,
+    "java\\com\\mydeck\\app\\ui\\settings\\FontLicensesScreen.kt": 11,
+    "java\\com\\mydeck\\app\\ui\\settings\\HttpUrlWarningText.kt": 0,
+    "java\\com\\mydeck\\app\\ui\\settings\\LogViewScreen.kt": 9,
+    "java\\com\\mydeck\\app\\ui\\settings\\LogViewViewModel.kt": 23,
+    "java\\com\\mydeck\\app\\ui\\settings\\OpenSourceLibrariesScreen.kt": 4,
+    "java\\com\\mydeck\\app\\ui\\settings\\OpenSourceLibrariesViewModel.kt": 6,
+    "java\\com\\mydeck\\app\\ui\\settings\\ReadingSettingsScreen.kt": 14,
+    "java\\com\\mydeck\\app\\ui\\settings\\ReadingSettingsViewModel.kt": 14,
+    "java\\com\\mydeck\\app\\ui\\settings\\SettingsLabels.kt": 10,
+    "java\\com\\mydeck\\app\\ui\\settings\\SettingsScreen.kt": 3,
+    "java\\com\\mydeck\\app\\ui\\settings\\SettingsViewModel.kt": 12,
+    "java\\com\\mydeck\\app\\ui\\settings\\SyncSettingsScreen.kt": 19,
+    "java\\com\\mydeck\\app\\ui\\settings\\SyncSettingsViewModel.kt": 56,
+    "java\\com\\mydeck\\app\\ui\\settings\\composables\\SettingsSectionHeader.kt": 3,
+    "java\\com\\mydeck\\app\\ui\\share\\ShareActivity.kt": 37,
+    "java\\com\\mydeck\\app\\ui\\shell\\AppDrawerContent.kt": 27,
+    "java\\com\\mydeck\\app\\ui\\shell\\AppNavigationRailContent.kt": 1,
+    "java\\com\\mydeck\\app\\ui\\shell\\AppShell.kt": 36,
+    "java\\com\\mydeck\\app\\ui\\shell\\QueuedAddsSheet.kt": 15,
+    "java\\com\\mydeck\\app\\ui\\shell\\QueuedAddsViewModel.kt": 5,
+    "java\\com\\mydeck\\app\\ui\\theme\\AppColorSchemes.kt": 4,
+    "java\\com\\mydeck\\app\\ui\\theme\\ReaderThemeCss.kt": 11,
+    "java\\com\\mydeck\\app\\ui\\theme\\Theme.kt": 3,
+    "java\\com\\mydeck\\app\\ui\\theme\\Type.kt": 0,
+    "java\\com\\mydeck\\app\\ui\\theme\\sepia\\Color.kt": 0,
+    "java\\com\\mydeck\\app\\ui\\theme\\sepia\\Theme.kt": 0,
+    "java\\com\\mydeck\\app\\ui\\userguide\\GuideSequentialNavigation.kt": 13,
+    "java\\com\\mydeck\\app\\ui\\userguide\\MarkdownAssetLoader.kt": 48,
+    "java\\com\\mydeck\\app\\ui\\userguide\\MarkdownRenderer.kt": 14,
+    "java\\com\\mydeck\\app\\ui\\userguide\\UserGuideIndexScreen.kt": 15,
+    "java\\com\\mydeck\\app\\ui\\userguide\\UserGuideSectionScreen.kt": 49,
+    "java\\com\\mydeck\\app\\ui\\userguide\\UserGuideViewModel.kt": 29,
+    "java\\com\\mydeck\\app\\ui\\welcome\\WelcomeScreen.kt": 12,
+    "java\\com\\mydeck\\app\\ui\\whatsnew\\WelcomeGuideNudgeDialog.kt": 0,
+    "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewAssetLoader.kt": 38,
+    "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewHistoryScreen.kt": 3,
+    "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewHistoryViewModel.kt": 7,
+    "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewSheet.kt": 2,
+    "java\\com\\mydeck\\app\\ui\\whatsnew\\WhatsNewViewModel.kt": 12,
+    "java\\com\\mydeck\\app\\util\\AppVersion.kt": 3,
+    "java\\com\\mydeck\\app\\util\\BookmarkDebugExporter.kt": 21,
+    "java\\com\\mydeck\\app\\util\\BookmarkShareFormatter.kt": 3,
+    "java\\com\\mydeck\\app\\util\\FileLoggerTree.kt": 18,
+    "java\\com\\mydeck\\app\\util\\LoggerUtil.kt": 11,
+    "java\\com\\mydeck\\app\\util\\PkceUtil.kt": 0,
+    "java\\com\\mydeck\\app\\util\\Utils.kt": 21,
+    "java\\com\\mydeck\\app\\worker\\ActionSyncWorker.kt": 6,
+    "java\\com\\mydeck\\app\\worker\\BatchArticleLoadWorker.kt": 89,
+    "java\\com\\mydeck\\app\\worker\\CustomWorkManagerInitializer.kt": 3,
+    "java\\com\\mydeck\\app\\worker\\DateRangeContentSyncWorker.kt": 19,
+    "java\\com\\mydeck\\app\\worker\\DrainQueuedAddsWorker.kt": 28,
+    "java\\com\\mydeck\\app\\worker\\FullSyncWorker.kt": 41,
+    "java\\com\\mydeck\\app\\worker\\LoadBookmarksWorker.kt": 42,
+    "java\\com\\mydeck\\app\\worker\\OfflineContentForegroundInfo.kt": 5,
+    "java\\com\\mydeck\\app\\worker\\WorkManagerSyncScheduler.kt": 9
+  }
+}

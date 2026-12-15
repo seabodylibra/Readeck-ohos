@@ -1,0 +1,27 @@
+name: HarmonyOS
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+  schedule:
+    - cron: '15 4 * * 1'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: [self-hosted, Windows, X64, deveco26]
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node --test scripts/check.mjs
+      - run: python scripts/reader.py
+      - run: python scripts/server.py
+      - run: ./build.ps1
+      - if: github.event_name == 'schedule'
+        run: ./scripts/track.ps1 -FailOnChange
+

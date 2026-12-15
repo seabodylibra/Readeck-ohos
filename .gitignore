@@ -1,0 +1,14 @@
+.upstream/
+.tools/
+.idea/
+.hvigor/
+oh_modules/
+build/
+local.properties
+*.p12
+*.p7b
+*.cer
+*.jks
+*.hap
+signing/
+node_modules/
