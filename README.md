@@ -1,6 +1,6 @@
 # Readeck for HarmonyOS
 
-基于 [Readeck Android](https://codeberg.org/readeck/readeck-android) 的社区移植，GPLv3，保留[上游许可](LICENSE)。版本 0.1.0 处于开发阶段。当前包名 org.readeck.community.reader，发布前需确认开发者账号下可用的包名。没有发布或上传到外部仓库。
+基于 [Readeck Android](https://codeberg.org/readeck/readeck-android) 的社区移植，GPLv3，保留[上游许可](LICENSE)。版本 0.1.0 处于开发阶段。当前包名 org.readeck.community.reader，发布前需确认开发者账号下可用的包名。
 
 ## 构建
 
