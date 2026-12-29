@@ -69,10 +69,10 @@ struct Index {
       if (!this.online) this.lib.clear()
       this.restored = true
       if (this.online) {
-        this.books = JSON.parse(this.lib.read('index') || '[]') as Book[]
-        this.pending = JSON.parse(this.lib.read('pending') || '[]') as string[]
-        this.textScale = Number(this.lib.read('scale')) || 19
-        this.summaries = JSON.parse(this.lib.read('highlights') || '[]') as Summary[]
+        this.books = JSON.parse(await this.lib.read('index') || '[]') as Book[]
+        this.pending = JSON.parse(await this.lib.read('pending') || '[]') as string[]
+        this.textScale = Number(await this.lib.read('scale')) || 19
+        this.summaries = JSON.parse(await this.lib.read('highlights') || '[]') as Summary[]
         if (!this.books.length) await this.refresh()
         else this.message = '已载入离线书架，点同步获取更新'
       }
@@ -105,6 +105,12 @@ struct Index {
     if (this.sortMode === 1) return list.reverse()
     if (this.sortMode === 2) return list.sort((a: Book, b: Book) => a.title.localeCompare(b.title))
     return list
+  }
+
+  visibleSummaries(): Summary[] {
+    const q = this.q.toLowerCase()
+    if (!q) return this.summaries
+    return this.summaries.filter((s: Summary) => (s.text + s.note + s.bookmark_title).toLowerCase().includes(q))
   }
 
   async globalMarks(): Promise<void> {
@@ -190,13 +196,19 @@ struct Index {
     this.current = book.id
     this.titleDraft = book.title
     this.labels = book.labels.join(', ')
-    this.html = this.lib.read(book.id + '.html')
-    this.marks = JSON.parse(this.lib.read(book.id + '.marks') || '[]') as Mark[]
+    const html = await this.lib.read(book.id + '.html')
+    if (this.current !== book.id) return
+    this.html = html
+    const marks = await this.lib.read(book.id + '.marks')
+    if (this.current !== book.id) return
+    this.marks = JSON.parse(marks || '[]') as Mark[]
     if (!book.has_article) {
       this.message = '此书签暂无正文，可打开原文'
       return
     }
-    if (!this.html || this.lib.read(book.id + '.version') !== book.updated) {
+    const version = html ? await this.lib.read(book.id + '.version') : ''
+    if (this.current !== book.id) return
+    if (!html || version !== book.updated) {
       const raw = await this.lib.client.get(pathFor(book.id) + '/article')
       this.lib.write(book.id + '.html', raw)
       this.lib.write(book.id + '.version', book.updated)
@@ -319,19 +331,22 @@ struct Index {
       Search({ value: this.q, placeholder: this.highlights ? '搜索高亮和笔记' : '搜索标题、摘要或 #标签' }).onChange((v: string) => { this.q = v })
       if (this.highlights) {
         List({ space: 10 }) {
-          ForEach(this.summaries.filter((s: Summary) => (s.text + s.note + s.bookmark_title).toLowerCase().includes(this.q.toLowerCase())), (s: Summary) => {
-            ListItem() {
-              Column({ space: 8 }) {
-                Text(s.bookmark_title).fontSize(14).fontColor(brand)
-                Text(s.text).fontColor(ink)
-                if (s.note) { Text(s.note).fontColor(muted) }
-              }.width('100%').padding(15).backgroundColor(card).borderRadius(16).onClick(() => {
-                const found = this.books.find((b: Book) => b.id === s.bookmark_id)
-                if (found) this.run(async () => this.openBook(found))
-                else this.message = '请先同步书签'
-              })
-            }
-          })
+          Repeat<Summary>(this.visibleSummaries())
+            .each((row: RepeatItem<Summary>) => {
+              ListItem() {
+                Column({ space: 8 }) {
+                  Text(row.item.bookmark_title).fontSize(14).fontColor(brand)
+                  Text(row.item.text).fontColor(ink)
+                  if (row.item.note) { Text(row.item.note).fontColor(muted) }
+                }.width('100%').padding(15).backgroundColor(card).borderRadius(16).onClick(() => {
+                  const found = this.books.find((b: Book) => b.id === row.item.bookmark_id)
+                  if (found) this.run(async () => this.openBook(found))
+                  else this.message = '请先同步书签'
+                })
+              }
+            })
+            .key((s: Summary) => s.id)
+            .virtualScroll()
         }.layoutWeight(1).width('100%')
       } else {
       Row({ space: 4 }) {

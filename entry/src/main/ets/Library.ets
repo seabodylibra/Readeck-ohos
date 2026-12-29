@@ -41,9 +41,10 @@ export function matches(b: Book, tab: string, query: string): boolean {
 export class Library {
   client: Client = new Client()
   dir: string = ''
-  read(name: string): string {
+  async read(name: string): Promise<string> {
     const file = this.dir + '/rd-' + name
-    return fs.accessSync(file) ? fs.readTextSync(file) : ''
+    if (!await fs.access(file)) return ''
+    return fs.readText(file)
   }
   write(name: string, value: string): void {
     const file = this.dir + '/rd-' + name
