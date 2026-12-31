@@ -1,6 +1,9 @@
 # Readeck for HarmonyOS
 
-基于 [Readeck Android](https://codeberg.org/readeck/readeck-android) 的社区移植，GPLv3，保留[上游许可](LICENSE)。版本 0.1.0 处于开发阶段。当前包名 org.readeck.community.reader，发布前需确认开发者账号下可用的包名。
+> [!IMPORTANT]
+> **原生 ArkTS 版已停止维护。** 本仓库仅保留历史源码和构建说明。后续开发已转至 [Readeck-flutter-ohos](https://github.com/seabodylibra/Readeck-flutter-ohos)。请前往新仓库[下载最新版本](https://github.com/seabodylibra/Readeck-flutter-ohos/releases/latest)或[反馈问题](https://github.com/seabodylibra/Readeck-flutter-ohos/issues)。
+
+基于 [Readeck Android](https://codeberg.org/readeck/readeck-android) 的社区移植，GPLv3，保留[上游许可](LICENSE)。停更时版本为 0.1.0（开发版）。当前包名 org.readeck.community.reader，发布前需确认开发者账号下可用的包名。
 
 ## 构建
 
